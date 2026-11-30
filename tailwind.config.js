@@ -1,0 +1,68 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'Noto Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        gujarati: ['Noto Sans Gujarati', 'Inter', 'sans-serif'],
+      },
+      colors: {
+        navy: {
+          50: '#f2f6fb',
+          100: '#e2ecf7',
+          200: '#c0d6ec',
+          300: '#8fb7dc',
+          400: '#5a92c8',
+          500: '#3572ad',
+          600: '#255892',
+          700: '#1d4676',
+          800: '#143052',
+          900: '#0b2a4a',
+          950: '#071a30',
+        },
+        royal: {
+          50: '#eef4ff',
+          100: '#dbe6fe',
+          200: '#bfd3fe',
+          300: '#93b4fd',
+          400: '#608bfa',
+          500: '#3b63f6',
+          600: '#2547eb',
+          700: '#1d35d8',
+          800: '#1e2eaf',
+          900: '#1e2c8a',
+        },
+        saffron: {
+          50: '#fef9ec',
+          100: '#fdf0d1',
+          200: '#fbdca0',
+          300: '#f8c069',
+          400: '#f4a62a',
+          500: '#ef8b12',
+          600: '#d56c0b',
+          700: '#b1500d',
+          800: '#8f4011',
+          900: '#763511',
+        },
+        india: {
+          50: '#eefaf3',
+          100: '#d7f3e3',
+          200: '#b2e6cb',
+          300: '#7fd3ac',
+          400: '#4ab887',
+          500: '#279d6d',
+          600: '#1b7f58',
+          700: '#176648',
+          800: '#15513b',
+          900: '#123332',
+        },
+      },
+      boxShadow: {
+        card: '0 1px 2px rgba(11, 42, 74, 0.06), 0 8px 24px -12px rgba(11, 42, 74, 0.18)',
+        'card-hover': '0 2px 4px rgba(11, 42, 74, 0.08), 0 16px 40px -12px rgba(11, 42, 74, 0.28)',
+      },
+    },
+  },
+  plugins: [],
+};
